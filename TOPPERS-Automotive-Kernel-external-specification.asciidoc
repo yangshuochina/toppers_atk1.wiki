@@ -1,2 +1,3 @@
 . Position of this document
+
 This specification is external specification of TOPPERS Automotive Kernel. TOPPERS Automotive Kernel is OSEK/VDX (hereinafter referred to as OSEK) OS specification Version 2.2.1 compliant, and is an operating system created with reference to TOPPERS / JSP kernel 1.4. Since positioning of TOPPERS Automotive Kernel is an automotive OS, emphasis is placed on "strict real-time", "low resource", "scalability", "reliability" and "cost", in particular, other real-time operating systems There.
